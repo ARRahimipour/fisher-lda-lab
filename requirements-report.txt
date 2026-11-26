@@ -1,0 +1,5 @@
+reportlab>=4,<5
+Pillow>=10
+nbformat>=5
+nbclient>=0.10
+ipykernel>=6

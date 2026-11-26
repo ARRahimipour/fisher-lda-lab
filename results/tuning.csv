@@ -1,0 +1,361 @@
+dataset,repeat,fold,model,parameters
+Iris,1,1,Fisher LDA,{}
+Iris,1,1,Reference LDA,{}
+Iris,1,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,1,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Iris,1,1,PCA + LDA,{}
+Iris,1,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,1,1,Logistic,"{""logisticregression__C"": 10}"
+Iris,1,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": 0.1}"
+Iris,1,1,Majority,{}
+Iris,1,2,Fisher LDA,{}
+Iris,1,2,Reference LDA,{}
+Iris,1,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,1,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Iris,1,2,PCA + LDA,{}
+Iris,1,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Iris,1,2,Logistic,"{""logisticregression__C"": 10}"
+Iris,1,2,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Iris,1,2,Majority,{}
+Iris,1,3,Fisher LDA,{}
+Iris,1,3,Reference LDA,{}
+Iris,1,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,1,3,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Iris,1,3,PCA + LDA,{}
+Iris,1,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,1,3,Logistic,"{""logisticregression__C"": 10}"
+Iris,1,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": 0.1}"
+Iris,1,3,Majority,{}
+Iris,1,4,Fisher LDA,{}
+Iris,1,4,Reference LDA,{}
+Iris,1,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Iris,1,4,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Iris,1,4,PCA + LDA,{}
+Iris,1,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,1,4,Logistic,"{""logisticregression__C"": 10}"
+Iris,1,4,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": 0.1}"
+Iris,1,4,Majority,{}
+Iris,1,5,Fisher LDA,{}
+Iris,1,5,Reference LDA,{}
+Iris,1,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 2}"
+Iris,1,5,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Iris,1,5,PCA + LDA,{}
+Iris,1,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,1,5,Logistic,"{""logisticregression__C"": 1}"
+Iris,1,5,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Iris,1,5,Majority,{}
+Iris,2,1,Fisher LDA,{}
+Iris,2,1,Reference LDA,{}
+Iris,2,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Iris,2,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Iris,2,1,PCA + LDA,{}
+Iris,2,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,2,1,Logistic,"{""logisticregression__C"": 1}"
+Iris,2,1,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": 0.1}"
+Iris,2,1,Majority,{}
+Iris,2,2,Fisher LDA,{}
+Iris,2,2,Reference LDA,{}
+Iris,2,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,2,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Iris,2,2,PCA + LDA,{}
+Iris,2,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Iris,2,2,Logistic,"{""logisticregression__C"": 1}"
+Iris,2,2,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": 0.1}"
+Iris,2,2,Majority,{}
+Iris,2,3,Fisher LDA,{}
+Iris,2,3,Reference LDA,{}
+Iris,2,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,2,3,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Iris,2,3,PCA + LDA,{}
+Iris,2,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Iris,2,3,Logistic,"{""logisticregression__C"": 10}"
+Iris,2,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Iris,2,3,Majority,{}
+Iris,2,4,Fisher LDA,{}
+Iris,2,4,Reference LDA,{}
+Iris,2,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,2,4,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Iris,2,4,PCA + LDA,{}
+Iris,2,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,2,4,Logistic,"{""logisticregression__C"": 10}"
+Iris,2,4,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": 0.1}"
+Iris,2,4,Majority,{}
+Iris,2,5,Fisher LDA,{}
+Iris,2,5,Reference LDA,{}
+Iris,2,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Iris,2,5,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Iris,2,5,PCA + LDA,{}
+Iris,2,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Iris,2,5,Logistic,"{""logisticregression__C"": 10}"
+Iris,2,5,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Iris,2,5,Majority,{}
+Wine,1,1,Fisher LDA,{}
+Wine,1,1,Reference LDA,{}
+Wine,1,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.5, ""fisherlda__n_components"": 2}"
+Wine,1,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,1,1,PCA + LDA,{}
+Wine,1,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.5}"
+Wine,1,1,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,1,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,1,1,Majority,{}
+Wine,1,2,Fisher LDA,{}
+Wine,1,2,Reference LDA,{}
+Wine,1,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 2}"
+Wine,1,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,1,2,PCA + LDA,{}
+Wine,1,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,1,2,Logistic,"{""logisticregression__C"": 1}"
+Wine,1,2,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Wine,1,2,Majority,{}
+Wine,1,3,Fisher LDA,{}
+Wine,1,3,Reference LDA,{}
+Wine,1,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.5, ""fisherlda__n_components"": 2}"
+Wine,1,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,1,3,PCA + LDA,{}
+Wine,1,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.5}"
+Wine,1,3,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,1,3,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,1,3,Majority,{}
+Wine,1,4,Fisher LDA,{}
+Wine,1,4,Reference LDA,{}
+Wine,1,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Wine,1,4,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,1,4,PCA + LDA,{}
+Wine,1,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,1,4,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,1,4,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,1,4,Majority,{}
+Wine,1,5,Fisher LDA,{}
+Wine,1,5,Reference LDA,{}
+Wine,1,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Wine,1,5,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,1,5,PCA + LDA,{}
+Wine,1,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Wine,1,5,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,1,5,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,1,5,Majority,{}
+Wine,2,1,Fisher LDA,{}
+Wine,2,1,Reference LDA,{}
+Wine,2,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Wine,2,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,2,1,PCA + LDA,{}
+Wine,2,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,2,1,Logistic,"{""logisticregression__C"": 10}"
+Wine,2,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,2,1,Majority,{}
+Wine,2,2,Fisher LDA,{}
+Wine,2,2,Reference LDA,{}
+Wine,2,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 2}"
+Wine,2,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,2,2,PCA + LDA,{}
+Wine,2,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,2,2,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,2,2,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,2,2,Majority,{}
+Wine,2,3,Fisher LDA,{}
+Wine,2,3,Reference LDA,{}
+Wine,2,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.5, ""fisherlda__n_components"": 2}"
+Wine,2,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,2,3,PCA + LDA,{}
+Wine,2,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,2,3,Logistic,"{""logisticregression__C"": 1}"
+Wine,2,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": 0.1}"
+Wine,2,3,Majority,{}
+Wine,2,4,Fisher LDA,{}
+Wine,2,4,Reference LDA,{}
+Wine,2,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.5, ""fisherlda__n_components"": 2}"
+Wine,2,4,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,2,4,PCA + LDA,{}
+Wine,2,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,2,4,Logistic,"{""logisticregression__C"": 0.1}"
+Wine,2,4,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,2,4,Majority,{}
+Wine,2,5,Fisher LDA,{}
+Wine,2,5,Reference LDA,{}
+Wine,2,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.5, ""fisherlda__n_components"": 2}"
+Wine,2,5,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Wine,2,5,PCA + LDA,{}
+Wine,2,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Wine,2,5,Logistic,"{""logisticregression__C"": 1}"
+Wine,2,5,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Wine,2,5,Majority,{}
+Breast Cancer,1,1,Fisher LDA,{}
+Breast Cancer,1,1,Reference LDA,{}
+Breast Cancer,1,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,1,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,1,1,PCA + LDA,{}
+Breast Cancer,1,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.5}"
+Breast Cancer,1,1,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,1,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,1,1,Majority,{}
+Breast Cancer,1,2,Fisher LDA,{}
+Breast Cancer,1,2,Reference LDA,{}
+Breast Cancer,1,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,1,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,1,2,PCA + LDA,{}
+Breast Cancer,1,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,1,2,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,1,2,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,1,2,Majority,{}
+Breast Cancer,1,3,Fisher LDA,{}
+Breast Cancer,1,3,Reference LDA,{}
+Breast Cancer,1,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,1,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,1,3,PCA + LDA,{}
+Breast Cancer,1,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,1,3,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,1,3,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,1,3,Majority,{}
+Breast Cancer,1,4,Fisher LDA,{}
+Breast Cancer,1,4,Reference LDA,{}
+Breast Cancer,1,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,1,4,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Breast Cancer,1,4,PCA + LDA,{}
+Breast Cancer,1,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,1,4,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,1,4,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,1,4,Majority,{}
+Breast Cancer,1,5,Fisher LDA,{}
+Breast Cancer,1,5,Reference LDA,{}
+Breast Cancer,1,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,1,5,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 0.1}"
+Breast Cancer,1,5,PCA + LDA,{}
+Breast Cancer,1,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,1,5,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,1,5,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,1,5,Majority,{}
+Breast Cancer,2,1,Fisher LDA,{}
+Breast Cancer,2,1,Reference LDA,{}
+Breast Cancer,2,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.01, ""fisherlda__n_components"": 1}"
+Breast Cancer,2,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,2,1,PCA + LDA,{}
+Breast Cancer,2,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,2,1,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,2,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,2,1,Majority,{}
+Breast Cancer,2,2,Fisher LDA,{}
+Breast Cancer,2,2,Reference LDA,{}
+Breast Cancer,2,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.01, ""fisherlda__n_components"": 1}"
+Breast Cancer,2,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,2,2,PCA + LDA,{}
+Breast Cancer,2,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,2,2,Logistic,"{""logisticregression__C"": 10}"
+Breast Cancer,2,2,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Breast Cancer,2,2,Majority,{}
+Breast Cancer,2,3,Fisher LDA,{}
+Breast Cancer,2,3,Reference LDA,{}
+Breast Cancer,2,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,2,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,2,3,PCA + LDA,{}
+Breast Cancer,2,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.5}"
+Breast Cancer,2,3,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,2,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Breast Cancer,2,3,Majority,{}
+Breast Cancer,2,4,Fisher LDA,{}
+Breast Cancer,2,4,Reference LDA,{}
+Breast Cancer,2,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.1, ""fisherlda__n_components"": 1}"
+Breast Cancer,2,4,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,2,4,PCA + LDA,{}
+Breast Cancer,2,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,2,4,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,2,4,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Breast Cancer,2,4,Majority,{}
+Breast Cancer,2,5,Fisher LDA,{}
+Breast Cancer,2,5,Reference LDA,{}
+Breast Cancer,2,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.01, ""fisherlda__n_components"": 1}"
+Breast Cancer,2,5,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 0.1}"
+Breast Cancer,2,5,PCA + LDA,{}
+Breast Cancer,2,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.1}"
+Breast Cancer,2,5,Logistic,"{""logisticregression__C"": 1}"
+Breast Cancer,2,5,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Breast Cancer,2,5,Majority,{}
+Two Moons,1,1,Fisher LDA,{}
+Two Moons,1,1,Reference LDA,{}
+Two Moons,1,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,1,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,1,1,PCA + LDA,{}
+Two Moons,1,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,1,1,Logistic,"{""logisticregression__C"": 10}"
+Two Moons,1,1,RBF SVM,"{""svc__C"": 1, ""svc__gamma"": ""scale""}"
+Two Moons,1,1,Majority,{}
+Two Moons,1,2,Fisher LDA,{}
+Two Moons,1,2,Reference LDA,{}
+Two Moons,1,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,1,2,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,1,2,PCA + LDA,{}
+Two Moons,1,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,1,2,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,1,2,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,1,2,Majority,{}
+Two Moons,1,3,Fisher LDA,{}
+Two Moons,1,3,Reference LDA,{}
+Two Moons,1,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,1,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,1,3,PCA + LDA,{}
+Two Moons,1,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,1,3,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,1,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,1,3,Majority,{}
+Two Moons,1,4,Fisher LDA,{}
+Two Moons,1,4,Reference LDA,{}
+Two Moons,1,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,1,4,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 1.0}"
+Two Moons,1,4,PCA + LDA,{}
+Two Moons,1,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,1,4,Logistic,"{""logisticregression__C"": 10}"
+Two Moons,1,4,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,1,4,Majority,{}
+Two Moons,1,5,Fisher LDA,{}
+Two Moons,1,5,Reference LDA,{}
+Two Moons,1,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,1,5,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 1.0}"
+Two Moons,1,5,PCA + LDA,{}
+Two Moons,1,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,1,5,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,1,5,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,1,5,Majority,{}
+Two Moons,2,1,Fisher LDA,{}
+Two Moons,2,1,Reference LDA,{}
+Two Moons,2,1,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,2,1,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,2,1,PCA + LDA,{}
+Two Moons,2,1,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,2,1,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,2,1,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,2,1,Majority,{}
+Two Moons,2,2,Fisher LDA,{}
+Two Moons,2,2,Reference LDA,{}
+Two Moons,2,2,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,2,2,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 1.0}"
+Two Moons,2,2,PCA + LDA,{}
+Two Moons,2,2,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,2,2,Logistic,"{""logisticregression__C"": 10}"
+Two Moons,2,2,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,2,2,Majority,{}
+Two Moons,2,3,Fisher LDA,{}
+Two Moons,2,3,Reference LDA,{}
+Two Moons,2,3,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,2,3,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,2,3,PCA + LDA,{}
+Two Moons,2,3,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,2,3,Logistic,"{""logisticregression__C"": 10}"
+Two Moons,2,3,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,2,3,Majority,{}
+Two Moons,2,4,Fisher LDA,{}
+Two Moons,2,4,Reference LDA,{}
+Two Moons,2,4,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,2,4,Kernel Fisher,"{""fisherlda__alpha"": 0.1, ""nystroem__gamma"": 1.0}"
+Two Moons,2,4,PCA + LDA,{}
+Two Moons,2,4,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,2,4,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,2,4,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,2,4,Majority,{}
+Two Moons,2,5,Fisher LDA,{}
+Two Moons,2,5,Reference LDA,{}
+Two Moons,2,5,Adaptive Fisher,"{""fisherlda__alpha"": 0.001, ""fisherlda__n_components"": 1}"
+Two Moons,2,5,Kernel Fisher,"{""fisherlda__alpha"": 0.01, ""nystroem__gamma"": 1.0}"
+Two Moons,2,5,PCA + LDA,{}
+Two Moons,2,5,QDA,"{""quadraticdiscriminantanalysis__reg_param"": 0.01}"
+Two Moons,2,5,Logistic,"{""logisticregression__C"": 1}"
+Two Moons,2,5,RBF SVM,"{""svc__C"": 10, ""svc__gamma"": ""scale""}"
+Two Moons,2,5,Majority,{}

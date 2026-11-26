@@ -1,0 +1,129 @@
+# ============================================================
+# FisherLDA Lab
+# Author: Alireza Rahimipour Anaraki
+# ============================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Python packaging
+build/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+MANIFEST
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# IDEs and editors
+.idea/
+.vscode/
+.vs/
+*.iml
+*.swp
+*.swo
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# Testing and code coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+test-results/
+
+# Static analysis and formatting
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.dmypy.json
+.pytype/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.lock
+tmp/
+temp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Machine learning artifacts
+checkpoints/
+models/
+artifacts/
+wandb/
+mlruns/
+lightning_logs/
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# Additional experimental outputs
+results_extended/
+results_dev/
+results_tmp/
+runs/
+outputs/
+cache/
+.cache/
+
+# Documentation build artifacts
+docs/_build/
+site/
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# Compressed archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Preserve research datasets and reference results
+!data/
+!data/*.csv
+!results/
+!results/**
+!docs/Research_Report.pdf
+!Research_Explorer.ipynb

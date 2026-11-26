@@ -1,0 +1,10 @@
+model,rank
+RBF SVM,3.125
+QDA,3.625
+Fisher LDA,3.875
+Logistic,3.875
+Reference LDA,3.875
+Adaptive Fisher,4.75
+Kernel Fisher,5.125
+PCA + LDA,7.75
+Majority,9.0

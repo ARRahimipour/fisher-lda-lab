@@ -1,0 +1,20 @@
+test_binary_limit (test_fisher.TestFisher.test_binary_limit) ... ok
+test_generalized_eigen_equation (test_fisher.TestFisher.test_generalized_eigen_equation) ... ok
+test_invalid_components (test_fisher.TestFisher.test_invalid_components) ... ok
+test_one_component (test_fisher.TestFisher.test_one_component) ... ok
+test_probability_normalization (test_fisher.TestFisher.test_probability_normalization) ... ok
+test_reference_predictions_and_probabilities (test_fisher.TestFisher.test_reference_predictions_and_probabilities) ... ok
+test_scatter_decomposition (test_fisher.TestFisher.test_scatter_decomposition) ... ok
+test_singular_scatter_and_regularization (test_fisher.TestFisher.test_singular_scatter_and_regularization) ... ok
+test_training_mean_only (test_fisher.TestFisher.test_training_mean_only) ... ok
+test_outer_coverage (test_protocol.TestProtocol.test_outer_coverage) ... ok
+test_outer_disjoint (test_protocol.TestProtocol.test_outer_disjoint) ... ok
+test_paired_alignment (test_protocol.TestProtocol.test_paired_alignment) ... ok
+test_probabilities (test_protocol.TestProtocol.test_probabilities) ... ok
+test_reference_equivalence (test_protocol.TestProtocol.test_reference_equivalence) ... ok
+test_singular_cases (test_protocol.TestProtocol.test_singular_cases) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.167s
+
+OK

@@ -1,0 +1,79 @@
+{
+  "author": "Alireza Rahimipour Anaraki",
+  "seed": 42,
+  "outer_repeats": 2,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "datasets": [
+    {
+      "dataset": "Iris",
+      "samples": 150,
+      "features": 4,
+      "classes": 3,
+      "class_counts": [
+        50,
+        50,
+        50
+      ],
+      "class_names": [
+        "setosa",
+        "versicolor",
+        "virginica"
+      ]
+    },
+    {
+      "dataset": "Wine",
+      "samples": 178,
+      "features": 13,
+      "classes": 3,
+      "class_counts": [
+        59,
+        71,
+        48
+      ],
+      "class_names": [
+        "class_0",
+        "class_1",
+        "class_2"
+      ]
+    },
+    {
+      "dataset": "Breast Cancer",
+      "samples": 569,
+      "features": 30,
+      "classes": 2,
+      "class_counts": [
+        212,
+        357
+      ],
+      "class_names": [
+        "malignant",
+        "benign"
+      ]
+    },
+    {
+      "dataset": "Two Moons",
+      "samples": 300,
+      "features": 2,
+      "classes": 2,
+      "class_counts": [
+        150,
+        150
+      ],
+      "class_names": [
+        "0",
+        "1"
+      ]
+    }
+  ],
+  "outer_evaluations": 360,
+  "inner_candidate_fits": 2640,
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}
